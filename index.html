@@ -164,26 +164,60 @@ footer a{color:#D49181;text-decoration:none;margin:0 6px}
 .inv .nota{margin-top:14px;font-size:14px;opacity:.85}
 @media(max-width:760px){.fz,.dos2,.dir,.fuentes{grid-template-columns:1fr;columns:1}.fch{grid-template-columns:1fr 1fr}}
 </style>
+<style id="rm-portada">
+.hero.rm-p{position:relative;overflow:hidden;min-height:min(92vh,900px);display:flex;flex-direction:column;justify-content:center;background:var(--rmf,#0b0b0d)}
+.hero.rm-p>.rm-fondo{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero.rm-p>.rm-fondo img,.hero.rm-p>.rm-fondo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;display:block}
+.hero.rm-p>.rm-fondo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.66) 36%,rgba(0,0,0,.14) 62%,rgba(0,0,0,0) 76%),linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0) 32%)}
+.hero.rm-p>*:not(.rm-fondo){position:relative;z-index:1}
+.hero.rm-p .hero-g{grid-template-columns:minmax(0,660px)!important}
+.hero.rm-p p.rm-frase{font-family:'Lora',Georgia,serif;font-style:italic;font-size:clamp(20px,2.3vw,27px);line-height:1.36;color:rgba(255,255,255,.94);max-width:30ch;margin:0 0 14px}
+.hero.rm-p p.rm-desc{font-size:clamp(14.5px,1.35vw,16px);line-height:1.6;color:rgba(255,255,255,.74);max-width:52ch;margin:0 0 22px;font-style:normal}
+.hero.rm-p.rm-b{text-align:left;align-items:flex-start;padding-left:max(24px,calc((100vw - 1180px)/2));padding-right:24px}
+.hero.rm-p.rm-b h1{margin-left:0;margin-right:0;max-width:18ch}
+.hero.rm-p.rm-b .chips,.hero.rm-p.rm-b .hero-ctas{justify-content:flex-start;margin-left:0;margin-right:0}
+.hero.rm-p.rm-b>*:not(.rm-fondo){max-width:700px}
+.hero.rm-p.rm-b p.rm-frase{margin-top:18px}
+.rm-vid{display:block}
+.rm-cal{background:var(--rmf,#0b0b0d);padding:30px 24px 34px;border-top:1px solid rgba(255,255,255,.08)}
+.rm-cal .hcal{max-width:1180px;margin:0 auto;border:0;background:transparent;padding:0}
+.rm-cal .hcal ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:0 22px;margin-top:10px}
+.rm-cal .hcal li{grid-template-columns:1fr;gap:2px;border-bottom:0;border-top:1px solid rgba(255,255,255,.1);padding:10px 0}
+@media (max-width:820px){
+ .hero.rm-p{min-height:0;justify-content:flex-start;padding-top:min(68svh,600px)!important}
+ .hero.rm-p>.rm-fondo{bottom:auto;height:min(100svh,880px)}
+ .hero.rm-p>.rm-fondo img{object-position:center top}
+ .hero.rm-p>.rm-fondo:after{background:linear-gradient(0deg,var(--rmf,#0b0b0d) 0%,rgba(0,0,0,.72) 34%,rgba(0,0,0,.18) 62%,rgba(0,0,0,.1) 100%)}
+ .rm-vid{display:none}
+ .hero.rm-p .top{margin-bottom:22px}
+}
+@media (prefers-reduced-motion:reduce){.rm-vid{display:none}}
+</style>
 </head><body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4QGSFN5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header class="hero"><div class="wrap">
+<header class="hero rm-p"><!-- rm-portada --><style>.hero.rm-p,.rm-cal{--rmf:#161F28}</style><div class="rm-fondo" aria-hidden="true"><picture><source media="(max-width:820px)" srcset="portada-movil.jpg"><img src="portada-hero.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture></div><!-- /rm-portada --><div class="wrap">
  <div class="top"><span>RiskMathics Financial Institute &middot; est. 2005</span><span>CURSO EJECUTIVO · 2026–2027</span></div>
  <div class="hero-g">
   <div>
    <div class="k">STRESS TESTING · ESCENARIOS</div>
    <h1>Enterprise Stress Testing &amp; Scenario Design<span class="vh">: </span><small>CCAR/EBA &amp; ICAAP</small></h1>
    <div class="rule"></div>
-   <p class="tag">A good stress test shows in advance where the balance sheet is vulnerable. This course shows how to design scenarios, project losses and turn the results into action.</p>
+   <p class="tag rm-frase">Sin acciones de la administración que puedan ejecutarse, el escenario más severo se queda en el papel.</p><p class="tag rm-desc">A good stress test shows in advance where the balance sheet is vulnerable. This course shows how to design scenarios, project losses and turn the results into action.</p>
    <div class="chips"><span class="chip">4 sesiones</span><span class="chip">10 horas</span><span class="chip">Inicia 20 Jul 2027</span><span class="chip">USD $1,400 + TAX</span></div>
    <div class="ctas"><a class="btn btn-p" href="#rm-enroll">Inscr&iacute;bete</a><a class="btn btn-g" href="#temario">Ver el temario</a><a class="btn btn-g" href="https://stresstestingdesign.riskmathics.com/folleto.pdf" target="_blank" rel="noopener" data-rm-directo="1">Descargar el folleto</a></div>
   </div>
-  <div><div class="hcal"><div class="k">Calendario &middot; Julio 2027</div><ul><li><b>Mar 20 Jul</b><span>Sesión 1</span></li><li><b>Jue 22 Jul</b><span>Sesión 2</span></li><li><b>Lun 26 Jul</b><span>Sesión 3</span></li><li><b>Mar 27 Jul</b><span>Sesión 4</span></li></ul><em>19:00 a 21:30 h &middot; hora de la Ciudad de M&eacute;xico</em></div></div>
+  
+  <!-- rm-cal:
+  &lt;div&gt;&lt;div class="hcal"&gt;&lt;div class="k"&gt;Calendario &amp;middot; Julio 2027&lt;/div&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Mar 20 Jul&lt;/b&gt;&lt;span&gt;Sesión 1&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Jue 22 Jul&lt;/b&gt;&lt;span&gt;Sesión 2&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Lun 26 Jul&lt;/b&gt;&lt;span&gt;Sesión 3&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Mar 27 Jul&lt;/b&gt;&lt;span&gt;Sesión 4&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;em&gt;19:00 a 21:30 h &amp;middot; hora de la Ciudad de M&amp;eacute;xico&lt;/em&gt;&lt;/div&gt;&lt;/div&gt;
+ -->
+
  </div>
 </div></header>
+<!-- rm-portada --><section class="rm-cal"><div class="wrap"><div class="hcal"><div class="k">Calendario &middot; Julio 2027</div><ul><li><b>Mar 20 Jul</b><span>Sesión 1</span></li><li><b>Jue 22 Jul</b><span>Sesión 2</span></li><li><b>Lun 26 Jul</b><span>Sesión 3</span></li><li><b>Mar 27 Jul</b><span>Sesión 4</span></li></ul><em>19:00 a 21:30 h &middot; hora de la Ciudad de M&eacute;xico</em></div></div></section><!-- /rm-portada -->
 <div class="barra"><span>4 sesiones</span><em>|</em><span>10 horas</span><em>|</em><span>19:00 a 21:30 h CDMX</span><em>|</em><span>Virtual en vivo</span><em>|</em><span>Inicia 20 Jul 2027</span></div>
 
 <section class="sec papel" id="industria"><div class="wrap">
