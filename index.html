@@ -193,13 +193,23 @@ footer a{color:#D49181;text-decoration:none;margin:0 6px}
 }
 @media (prefers-reduced-motion:reduce){.rm-vid{display:none}}
 </style>
+<style id="rm-arte">/* portada con el mismo objeto del correo, 29-dic-2026 */
+.hero.rm-p>.rm-fondo img{object-position:right center;transform-origin:74% 48%;animation:rm-arte 24s ease-in-out infinite alternate}
+@keyframes rm-arte{to{transform:scale(1.055)}}
+.hero.rm-p>.rm-fondo:after{background:linear-gradient(90deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.26) 38%,rgba(0,0,0,0) 60%)}
+@media (min-width:821px){.hero.rm-p>.top,.hero.rm-p>.hero-g,.hero.rm-p>.wrap{width:100%;max-width:1180px;margin-left:auto;margin-right:auto}.hero.rm-p .hero-g{grid-template-columns:minmax(0,600px)!important}.hero.rm-p .top{flex-direction:column;justify-content:flex-start;gap:5px;margin-bottom:44px}}
+@media (min-width:821px) and (max-width:1240px){.hero.rm-p>.rm-fondo:after{background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,0) 86%)}}
+@media (max-width:820px){.hero.rm-p>.rm-fondo img{object-position:center top;transform-origin:50% 28%}.hero.rm-p{padding-top:min(56svh,480px)!important}.hero.rm-p>.rm-fondo:after{background:linear-gradient(0deg,var(--rmf,#0b0b0d) 0%,rgba(0,0,0,0) 45%)}}
+.hero.rm-p h1,.hero.rm-p h1 small{color:#fff}.hero.rm-p .top{color:rgba(255,255,255,.76)}.hero.rm-p .chip,.hero.rm-p .btn-g{color:#fff;border-color:rgba(255,255,255,.34)}
+@media (prefers-reduced-motion:reduce){.hero.rm-p>.rm-fondo img{animation:none}}
+</style>
 </head><body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4QGSFN5"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header class="hero rm-p"><!-- rm-portada --><style>.hero.rm-p,.rm-cal{--rmf:#161F28}</style><div class="rm-fondo" aria-hidden="true"><picture><source media="(max-width:820px)" srcset="portada-movil.jpg"><img src="portada-hero.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture></div><!-- /rm-portada --><div class="wrap">
+<header class="hero rm-p"><!-- rm-portada --><style>.hero.rm-p,.rm-cal{--rmf:#161F28}</style><div class="rm-fondo" aria-hidden="true"><picture><source media="(max-width:820px)" srcset="arte-movil.webp"><img src="arte-hero.webp" srcset="arte-hero.webp 1920w, arte-hero-g.webp 2560w" sizes="100vw" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture></div><!-- /rm-portada --><div class="wrap">
  <div class="top"><span>RiskMathics Financial Institute &middot; est. 2005</span><span>CURSO EJECUTIVO · 2027</span></div>
  <div class="hero-g">
   <div>
